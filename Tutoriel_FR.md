@@ -8,7 +8,7 @@ Sommaire:
 <br>
 
 ----
-# Présentation
+## Présentation
 Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [Win98 On QEMU.pdf](./Win9x%20On%20QEMU%20v0.2.0.pdf) offre des explications supplémentaires si vous désirez approfondir.
 
 
@@ -21,16 +21,16 @@ Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [W
 
 <br>
 
-# Installation
+## Installation
+### Base
 - Décompressez le package
 - Installez QEMU
-- Décompressez ShaderGlass où vous voulez par contre pensez à faire un lien dans le menu et éventuellement dans la barre des tâches
 - Placer l'image disque système win98fr.raw dans le dossier qui vous arrange. 
 
 
 <br>
 
-## Réseau (optionnel)
+### Réseau (optionnel)
 
 
 !!! Note Je vous propose une connexion en mode bridge, vous pouvez accéder au net comme à toutes les machines du réseau
@@ -48,10 +48,16 @@ Si vous choisissez d'installer le réseau:
 
 <br>
 
-# Lancement
+### Optimisation Graphique (optionnel)
+- Décompressez ShaderGlass où vous voulez par contre pensez à faire un lien dans le menu et éventuellement dans la barre des tâches
+
+
+<br>
+
+## Lancement
 Vous pouvez lancer en ligne de commande ou utiliser le nouveau script powershell
 
-## Lancement automatisé de QEMU
+### Lancement automatisé de QEMU
 C'est un début de script, si le fichier de configuration json n'existe pas il sera créé.
 
 Fonctionnement:
@@ -64,7 +70,7 @@ Fonctionnement:
 
 <br>
 
-## Lancement Manuel de QEMU
+### Lancement Manuel de QEMU
 - Ouvrez une invite de commande ou powershell.
   - Déplacez vous dans le répertoire d'installation de QEMU
     - Lancez la commande (voir aide):
@@ -79,8 +85,13 @@ Fonctionnement:
 - QEMU démarre
 
 <br>
+ 
+### Optimisation du rendu
+Si ShaderGlass a été mis en place
 
-## Optimisation du rendu
+<br>
+
+Manipulation
 - Maximisez la fenêtre de QEMU
 - Optimisation du rendu (optionnel)
     - Lancez à présent le logiciel [ShaderGlass](#contenu-du-package)
@@ -89,5 +100,3 @@ Fonctionnement:
     - Mettez ShaderGlass en plein écran avec CTRL+Shift+G
 
 <br>
-
-C'est tout, Enjoy !
