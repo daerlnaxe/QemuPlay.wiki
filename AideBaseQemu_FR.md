@@ -13,7 +13,7 @@ Exemples de lancement
 <br>
 
 # Réseaux
-Différents mode:
+Différents modes:
 - Par défaut : 
   - Connexion au net possible
   - Impossible de dialoguer avec l'hôte.
@@ -31,18 +31,9 @@ Différents mode:
 
 <br>
 
-### Partage de connexion
-Configuration carte réseau physique Hôte  
-![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/3ac6d10e-6adf-4886-8e6f-3f7e6d9bded2)
+La mise en place est décrite sur cette [page](https://github.com/daerlnaxe/QemuPlay/wiki/AideR%C3%A9seauQemu)
 
 
-Host  
-![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/8b2cab7d-5c93-4369-a684-3cd63115a01d)
-
-Guest  
-![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/cc9ac67d-263c-4079-93ab-4bf7098ddea4)
-
-<br>
 
 
  
