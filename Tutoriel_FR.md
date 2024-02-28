@@ -83,6 +83,10 @@ Fonctionnement:
 
 <br>
 
+![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/25739a61-bc16-4921-a42d-ea4add1ecf5f)
+
+<br>
+
 > [!WARNING]
 > Si un des chemins utilisé n'existe pas, vous aurez une sortie sèche sans avertissement
 
