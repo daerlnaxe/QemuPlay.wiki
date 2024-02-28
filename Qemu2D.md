@@ -13,8 +13,11 @@
 Tutorial version: 0.3  
 Author: Alexandre CODOUL aka Daerlnaxe
 
+<br>
 
-
+<details>
+  <summary>Click me</summary>
+</details>
 # Presentation
 The purpose of this package is to allow you to create a virtual machine under QEMU in order to play 2D games requiring Windows98. In addition you could have shaders on top to improve rendering.
 
