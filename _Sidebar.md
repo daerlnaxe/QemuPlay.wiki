@@ -6,6 +6,7 @@ Home
   - [(FR) Aide](./Aide_FR)
     - [Base Qemu](./AideBaseQemu_FR)
     - [ShaderGlass](./AideShaderGlass_FR)
+    - [Réseau QEMU](./AideRéseauQemu)
   - Annexes
   - Development
     - [PowerShell Script](./Qemu2D_Script)
