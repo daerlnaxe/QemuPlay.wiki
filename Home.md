@@ -13,7 +13,7 @@ Sommaire
 - v0.3.0: 
     - Dissociation paquet/image
     - Refonte du tutoriel pour être plus accessible + ajout au package.
-    - Tests avec la version compilée QEMU du 24/122023
+    - Tests avec la version compilée QEMU du 24/12/2023
     - `-sdl` devient `-display sdl`
     - Modification du drivers pour la carte graphique cirrus
         - Retour vers les drivers 1.12|1.31
