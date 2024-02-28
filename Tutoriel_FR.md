@@ -115,6 +115,7 @@ Fonctionnement:
     - Lancement sans réseau
     - Lancement avec réseau
 - Vous êtes guidé dans les étapes.
+- Lance Automatiquement ShaderGlass
 
 <br>
 
@@ -142,10 +143,16 @@ Fonctionnement:
 ### Optimisation du rendu
 Si vous désirez améliorer le rendu, vous pouvez utiliser ShaderGlass.
 
+
+<br>
+
+> [!WARNING]
+> A chaque changement de résolution, si vous êtes en mode Input:window il faudra refaire la manipulation.
+
 <br>
 
 > [!NOTE]
-> Une version est mise à disposition dans le package au cas où.
+> Une version est mise à disposition dans le package au cas où, avec un fichier de configuration `Qemu2D_Default.sgp` 
 
 <br>
 
