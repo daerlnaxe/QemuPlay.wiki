@@ -1,3 +1,12 @@
 # TODO
 - [ ] Vérifier dans le temps pour la taille du disque
 - [ ] Refaire Benchmark qcow2 VS raw (snapshots intéressants)
+
+
+# Contrôles d'intégrité de l'image HDD
+- [x] Stop : ok
+- [x] Reboot : ok
+- [x] Arrêt brutal
+- [x] Désinstallation d'application
+- [x] Lancement après copie de l'image >> Erreur
+- [x] Lancement durant la copie de l'image, puis lancement après >> Erreur, impossible de relancer l'image.
