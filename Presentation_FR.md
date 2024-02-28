@@ -23,7 +23,7 @@ Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afi
 > Ne jamais lire une image HDD avec QEMU si vous êtes en train d'en faire une copie manuellement: gros risque de corruption.
 
 > [!CAUTION]
-> En utilisant le mode réseau vous serez sur internet avec une machine obsolète, faites très attention !
+> En utilisant le mode réseau vous serez sur internet avec un OS obsolète, faites très attention !
 
 <br>
 
