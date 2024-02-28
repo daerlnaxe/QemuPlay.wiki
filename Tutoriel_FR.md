@@ -1,8 +1,13 @@
 Sommaire:
 - [Présentation](#Présentation)
   - [Lexique](#Lexique)
-  - []
+- [Installation](#Installation)
+  - [Réseau (Optionnel)](#réseau-optionnel)
+  - [Lancement][#Lancement]
 
+<br>
+
+----
 # Présentation
 Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [Win98 On QEMU.pdf](./Win9x%20On%20QEMU%20v0.2.0.pdf) offre des explications supplémentaires si vous désirez approfondir.
 
@@ -17,7 +22,6 @@ Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [W
 <br>
 
 # Installation
-## Structure
 - Décompressez le package
 - Installez QEMU
 - Décompressez ShaderGlass où vous voulez par contre pensez à faire un lien dans le menu et éventuellement dans la barre des tâches
@@ -44,10 +48,10 @@ Si vous choisissez d'installer le réseau:
 
 <br>
 
-## Lancement
+# Lancement
 Vous pouvez lancer en ligne de commande ou utiliser le nouveau script powershell
 
-### Lancement automatisé de QEMU
+## Lancement automatisé de QEMU
 C'est un début de script, si le fichier de configuration json n'existe pas il sera créé.
 
 Fonctionnement:
@@ -60,7 +64,7 @@ Fonctionnement:
 
 <br>
 
-### Lancement Manuel de QEMU
+## Lancement Manuel de QEMU
 - Ouvrez une invite de commande ou powershell.
   - Déplacez vous dans le répertoire d'installation de QEMU
     - Lancez la commande (voir aide):
@@ -76,7 +80,7 @@ Fonctionnement:
 
 <br>
 
-### Optimisation du rendu
+## Optimisation du rendu
 - Maximisez la fenêtre de QEMU
 - Optimisation du rendu (optionnel)
     - Lancez à présent le logiciel [ShaderGlass](#contenu-du-package)
