@@ -1,6 +1,7 @@
 Sommaire
 - [Conseils](#Conseils)
 - [Interface TAP OpenVPN](#Interface-Tap-OpenVPN)
+- [Partage de connexion](Partage-de-connexion)
 - [Mode Bridge](#Mode-Bridge)
 - [Debug](#Debug)
   - [Cas: 'Could not Open...'](#cas-tap-could-not-open-openvpn_tap)
@@ -43,10 +44,16 @@ Téléchargez [OpenVPN](https://openvpn.net/community-downloads/)
 
 ----
 # Partage de connexion
+Nécessite l'installation d'une [interface TAP](#Interface-TAP-OpenVPN)
+
+<br>
+
 Configuration carte réseau physique Hôte  
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/3ac6d10e-6adf-4886-8e6f-3f7e6d9bded2)
 
+<br>
 
+Une fois en place on voit que l'on a deux réseaux différents
 Host  
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/8b2cab7d-5c93-4369-a684-3cd63115a01d)
 
