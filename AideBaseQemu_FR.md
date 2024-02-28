@@ -15,3 +15,6 @@ Exemples de lancement
 # Réseaux
 Différents mode:
 - Par défaut : Connexion au net possible mais impossible de dialoguer avec l'hôte.
+- Partage de connexion: Connexion au net possible, dialogue hôte<>guest possible, dialogue avec les machines du réseau.
+
+### Partage de connexion
