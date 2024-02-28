@@ -84,7 +84,7 @@ Fonctionnement:
 <br>
 
 > [!WARNING]
-> Si un chemin n'existe pas, vous aurez une sortie sèche sans avertissement
+> Si un des chemins utilisé n'existe pas, vous aurez une sortie sèche sans avertissement
 
 <br>
 
