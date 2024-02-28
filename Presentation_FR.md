@@ -8,7 +8,6 @@ Sommaire:
   - [Références](#Références)
 - [Contenu du Package](#Contenu-Du-Package)
   - [Au sujet de l'image HDD windows 98](#Au-sujet-de-limage-HDD-windows-98)
-  - [Au Sujet du mode Bridge](#Au-sujet-du-mode-bridge)
   - [Quelques mots...](#Quelques-mots)
 
 <br>
@@ -23,6 +22,8 @@ Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afi
 > [!CAUTION]
 > Ne jamais lire une image HDD avec QEMU si vous êtes en train d'en faire une copie manuellement: gros risque de corruption.
 
+> [!CAUTION]
+> En utilisant le mode réseau vous serez sur internet avec une machine obsolète, faites très attention !
 
 <br>
 
@@ -73,10 +74,6 @@ epoYRfEw
 
 Le mot de passe pour se connecter est "1234", pensez à le changer.
 
-<br>
-
-## Au sujet du mode Bridge
-- Vous êtes sur le net donc attention
 
 <br>
 
