@@ -6,6 +6,8 @@ Home
   - [(FR) Aide](./Aide_FR)
     - [Base Qemu](./AideBaseQemu_FR)
     - [ShaderGlass](./AideShaderGlass_FR)
-  - Annexes 
+  - Annexes
+  - Development
+    - [PowerShell Script](./Qemu2D_Script)
 - [Qemu3DFX](./Qemu3DFX)
 - [ArchW98](./ArchW98)
