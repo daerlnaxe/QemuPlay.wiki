@@ -9,7 +9,7 @@ Sommaire:
 - [Lancement](#Lancement)
   - [Lancement Automatisé](#lancement-automatisé-de-qemu)
   - [Lancement Manuel](#lancement-manuel-de-qemu)
-  - [Optimisation du rendu Graphique](t#optimisation-du-rendu)
+  - [Optimisation du rendu Graphique](#optimisation-du-rendu)
 
 <br>
 
