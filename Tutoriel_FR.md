@@ -85,7 +85,7 @@ Fonctionnement:
     - Lancement sans réseau
     - Lancement avec réseau
 - Vous êtes guidé dans les étapes.
-- Lance Automatiquement ShaderGlass
+- Lance Automatiquement ShaderGlass (si l'exe est dans le même dossier)
 
 <br>
 
