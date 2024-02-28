@@ -83,7 +83,7 @@ Fonctionnement:
 
 <br>
 
-![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/25739a61-bc16-4921-a42d-ea4add1ecf5f)
+![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/e7ee789e-f971-4a90-9e3e-023e041ad136)
 
 <br>
 
