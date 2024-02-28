@@ -75,6 +75,7 @@ Si vous choisissez d'installer le réseau:
 - Renommez votre connexion (j'ai pris OpenVPN_TAP)
 - Sélectionnez votre carte réseau ainsi que le TAP, faites un clic droit et utilisez "Ajouter un pont"
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/76e1998d-f890-45b2-bf2d-212e7c2087f3)
+- Editez les propriétés du pont pour configurer l'IPv4 en Statique (Important)
 
 <br>
 
