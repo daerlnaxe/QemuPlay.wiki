@@ -7,6 +7,9 @@
 Tutorial version: 0.3  
 Author: Alexandre CODOUL aka Daerlnaxe
 
+> [!CAUTION]
+> This is a note.
+
 <br>
 
 # Presentation
@@ -20,7 +23,9 @@ Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afi
 
 <br>
 
-!!! DANGER Ne jamais lire une image HDD avec QEMU si vous êtes en train d'en faire une copie manuellement: gros risque de corruption.
+> [!CAUTION]
+> Ne jamais lire une image HDD avec QEMU si vous êtes en train d'en faire une copie manuellement: gros risque de corruption.
+
 
 <br>
 
