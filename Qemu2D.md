@@ -1,6 +1,7 @@
 **Table Of Content/Sommaire**
 - [Common](#Common)
 - [Presentation (En)](#Presentation)
+  - [Prerequises] (#Prerequises)
 - [Présentation (Fr)](#Présentation)
 
 # Common
@@ -20,7 +21,7 @@ The purpose of this package is to allow you to create a virtual machine under QE
 
 <br>
 
-## Prerequise
+## Prerequises
 - Windows x64.
 - An activation key for windows 98.
 - Test Machines
