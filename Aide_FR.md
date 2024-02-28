@@ -31,6 +31,8 @@ Exemples de lancement
   - Choose...
     - Choisir un shader
 
+<br>
+
 ## Avis sur les shaders
 - crt-hylian-curvature (géométrie, rend bien pour les jeux)
 - crt-easymode-halation (plus discret, global)
