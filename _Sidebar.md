@@ -3,5 +3,6 @@ Home
   - [(EN) Presentation](./Presentation_EN)
   - [(FR) Présentation](./Presentation_FR)
   - [(FR) Tutoriel](./Tutoriel_FR)
+  - Annexes 
 - [Qemu3DFX](./Qemu3DFX)
 - [ArchW98](./ArchW98)
