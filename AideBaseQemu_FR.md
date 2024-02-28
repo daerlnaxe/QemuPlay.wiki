@@ -14,7 +14,13 @@ Exemples de lancement
 
 # Réseaux
 Différents mode:
-- Par défaut : Connexion au net possible mais impossible de dialoguer avec l'hôte.
-- Partage de connexion: Connexion au net possible, dialogue hôte<>guest possible, dialogue avec les machines du réseau.
+- Par défaut : 
+  - Connexion au net possible
+  - Impossible de dialoguer avec l'hôte.
+- Partage de connexion:
+  - Connexion au net possible
+  - Création d'un subnet où l'interface TAP est routeur
+  - Dialogue hôte<>guest possible
+  - Dialogue avec les machines du réseau impossible
 
 ### Partage de connexion
