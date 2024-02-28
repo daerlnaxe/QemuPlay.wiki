@@ -1,8 +1,13 @@
 **Table Of Content/Sommaire**
 - [Common](#Common)
 - [Presentation (En)](#Presentation)
-  - [Prerequises] (#Prerequises)
+  - [Prerequises](#Prerequises)
+  - [References](#References)
 - [Présentation (Fr)](#Présentation)
+  - [Prérequis](#Prérequises)
+  - [Références](#Références)
+
+<br>
 
 # Common
 Tutorial version: 0.3  
@@ -30,7 +35,7 @@ The purpose of this package is to allow you to create a virtual machine under QE
 
 <br>
 
-## Références
+## References
 - [Video](http://www.youtube.com/watch?v=rqZagp_78ZE)
 - [Link packages](https://app.mediafire.com/0h1koc37bbeo5)
 
