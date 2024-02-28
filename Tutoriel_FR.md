@@ -60,9 +60,7 @@ Pour avoir des explications plus poussées voir le fichier `Win98 On Qemu.pdf` d
 
 <br>
 
-Si vous choisissez d'installer le réseau:
-
-
+[Page](https://github.com/daerlnaxe/QemuPlay/wiki/AideR%C3%A9seauQemu#Mode-Bridge) indiquant la mise en place.
 
 <br>
 
