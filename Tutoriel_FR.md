@@ -28,8 +28,9 @@ Pour avoir des explications plus poussées voir le fichier `Win98 On Qemu.pdf` d
 
 ## Liens
 - [Téléchargement pour installation ](https://app.mediafire.com/0h1koc37bbeo5)
-  - Image HDD: win98se-{lang}-v{version} (Last: v0.3)
-  - Qemu_Package-v{version} (Last: v0.3)
+  - Image HDD:
+    - FR : win98se-fr-v0.3
+  - Qemu_Package-v0.3
 - [ShaderGlass Releases](https://github.com/mausimus/ShaderGlass/releases) : Optionnel, pour améliorer le rendu via des shaders.
 - [Win98 On Qemu.pdf](https://github.com/daerlnaxe/QemuPlay/blob/main/Qemu2D/Win9x%20On%20QEMU%20v0.2.0.pdf) : Explications plus poussées mais également un mémo DOS pour les partitions.
 
