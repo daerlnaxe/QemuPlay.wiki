@@ -1,4 +1,9 @@
-# Tutoriel
+Sommaire:
+- [Présentation](#Présentation)
+  - [Lexique](#Lexique)
+  - []
+
+# Présentation
 Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [Win98 On QEMU.pdf](./Win9x%20On%20QEMU%20v0.2.0.pdf) offre des explications supplémentaires si vous désirez approfondir.
 
 
@@ -11,7 +16,8 @@ Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [W
 
 <br>
 
-## Installation
+# Installation
+## Structure
 - Décompressez le package
 - Installez QEMU
 - Décompressez ShaderGlass où vous voulez par contre pensez à faire un lien dans le menu et éventuellement dans la barre des tâches
@@ -20,7 +26,7 @@ Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [W
 
 <br>
 
-### Réseau (optionnel)
+## Réseau (optionnel)
 
 
 !!! Note Je vous propose une connexion en mode bridge, vous pouvez accéder au net comme à toutes les machines du réseau
