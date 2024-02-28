@@ -73,7 +73,7 @@ Vous pouvez lancer en ligne de commande ou utiliser le nouveau script powershell
 <br>
 
 ### Lancement automatisé de QEMU
-C'est un début de script, si le fichier de configuration json n'existe pas il sera créé.
+C'est un début de script **PowerShell**, si le fichier de configuration json n'existe pas il sera créé.
 
 Fonctionnement:
 - Choix:
