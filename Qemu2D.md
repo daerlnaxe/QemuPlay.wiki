@@ -4,22 +4,18 @@
 - [Présentation (Fr)](#Présentation)
 
 # Common
-Tutorial version: 0.3
+Tutorial version: 0.3  
 Author: Alexandre CODOUL aka Daerlnaxe
 
 <br>
 
 # Presentation
+The purpose of this package is to allow you to create a virtual machine under QEMU in order to play 2D games requiring Windows98. In addition you could have shaders on top to improve rendering.
 
 ----
 
 # Présentation
 Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afin de jouer aux jeux en 2D demandant Windows98 ainsi que d'avoir des shaders au dessus pour améliorer le rendu.
-
-<br>
-
-Version du tutoriel: 0.3  
-Auteur: Alexandre CODOUL aka Daerlnaxe
 
 
 <br>
