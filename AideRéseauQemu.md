@@ -17,7 +17,7 @@ Téléchargez [OpenVPN](https://openvpn.net/community-downloads/)
 <br>
 
 > [!WARNING]
-> Le nom de l'interface sera utilisé dans la ligne de commande pour `ifname` !
+> Le nom de la connexion sera utilisé dans la ligne de commande pour `ifname` !
 
 
 <br>
