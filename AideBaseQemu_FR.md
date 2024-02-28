@@ -41,3 +41,12 @@ Host
 
 Guest  
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/cc9ac67d-263c-4079-93ab-4bf7098ddea4)
+
+<br>
+
+## Mode Bridge
+- Passerelle identique pour tout le monde
+- Serveur DHCP du réseau peuvent définir l'IP
+- L'hôte à une adresse IP
+- La machine guest à sa propre IP
+ 
