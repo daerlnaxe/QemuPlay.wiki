@@ -64,9 +64,15 @@ Si vous choisissez d'installer le réseau:
 - Lancez l'installation d'OpenVPN, **mais n'installez que le TAP**.
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/a2d4ba1f-f496-4f18-92b0-11b6b738f9e9)
 - Configuration:
-    - Windows 10 : Panneau de configuration → Réseau et Internet → Modifier les options d’adaptateur
-    - Windows 11 : Panneau de configuration → Réseau et Internet → Centre Réseau et partage → Modifier paramètres de la carte
-    - Renommez votre connexion (j'ai pris OpenVPN_TAP)
+  - Windows 10 :
+    - Pressez les touches [Win]+[R]
+    - Taper 
+    ```
+    ncpa.cpl
+    ```
+    - Lancer   
+  - Windows 11 : Panneau de configuration → Réseau et Internet → Centre Réseau et partage → Modifier paramètres de la carte
+- Renommez votre connexion (j'ai pris OpenVPN_TAP)
 - Sélectionnez votre carte réseau ainsi que le TAP, faites un clic droit et utilisez "Ajouter un pont"
 
 
