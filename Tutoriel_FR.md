@@ -5,7 +5,6 @@ Sommaire:
 - [Installation](#Installation)
   - [Base](#base)
   - [Réseau (Optionnel)](#réseau-optionnel)
-  - [Optimisation Grahphique (Optionnel)](#optimisation-graphique-optionnel)
 - [Lancement](#Lancement)
   - [Lancement Automatisé](#lancement-automatisé-de-qemu)
   - [Lancement Manuel](#lancement-manuel-de-qemu)
@@ -61,11 +60,6 @@ Si vous choisissez d'installer le réseau:
 
 <br>
 
-### Optimisation Graphique (optionnel)
-- Décompressez ShaderGlass où vous voulez par contre pensez à faire un lien dans le menu et éventuellement dans la barre des tâches
-
-
-<br>
 
 ## Lancement
 Vous pouvez lancer en ligne de commande ou utiliser le nouveau script powershell
@@ -105,11 +99,17 @@ Fonctionnement:
 <br>
  
 ### Optimisation du rendu
-Si ShaderGlass a été mis en place
+Si vous désirez améliorer le rendu, vous pouvez utiliser ShaderGlass.
+
+<br>
+
+> [!NOTE]
+> Une version est mise à disposition dans le package au cas où.
 
 <br>
 
 Manipulation
+- Décompressez ShaderGlass où vous voulez par contre pensez à faire un lien dans le menu et éventuellement dans la barre des tâches
 - Maximisez la fenêtre de QEMU
 - Optimisation du rendu (optionnel)
     - Lancez à présent le logiciel [ShaderGlass](#contenu-du-package)
