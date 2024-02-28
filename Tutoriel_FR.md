@@ -6,7 +6,10 @@ Sommaire:
   - [Base](#base)
   - [Réseau (Optionnel)](#réseau-optionnel)
   - [Optimisation Grahphique (Optionnel)](#optimisation-graphique-optionnel)
-- [Lancement][#Lancement]
+- [Lancement](#Lancement)
+  - [Lancement Automatisé](#lancement-automatisé-de-qemu)
+  - [Lancement Manuel](#lancement-manuel-de-qemu)
+  - [Optimisation du rendu Graphique](t#optimisation-du-rendu)
 
 <br>
 
@@ -60,6 +63,7 @@ Si vous choisissez d'installer le réseau:
 
 ## Lancement
 Vous pouvez lancer en ligne de commande ou utiliser le nouveau script powershell
+<br>
 
 ### Lancement automatisé de QEMU
 C'est un début de script, si le fichier de configuration json n'existe pas il sera créé.
