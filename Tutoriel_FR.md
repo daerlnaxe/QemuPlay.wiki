@@ -21,8 +21,8 @@ Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [W
 
 <br>
 
-## Installation
-### Base
+# Installation
+## Base
 - Décompressez le package
 - Installez QEMU
 - Placer l'image disque système win98fr.raw dans le dossier qui vous arrange. 
