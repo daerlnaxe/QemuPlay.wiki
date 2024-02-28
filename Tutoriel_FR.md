@@ -60,7 +60,8 @@ Pour avoir des explications plus poussées voir le fichier `Win98 On Qemu.pdf` d
 
 <br>
 
-[Page](https://github.com/daerlnaxe/QemuPlay/wiki/AideR%C3%A9seauQemu#Mode-Bridge) indiquant la mise en place.
+- Suivre le tutoriel de cette[page](https://github.com/daerlnaxe/QemuPlay/wiki/AideR%C3%A9seauQemu#Mode-Bridge) indiquant la mise en place.
+- Au niveau du guest, éventuellement paramétrer la Passerelle, mais vous pouvez laisser la configuration en automatique.
 
 <br>
 
