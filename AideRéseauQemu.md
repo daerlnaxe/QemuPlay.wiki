@@ -1,3 +1,12 @@
+Sommaire
+- [Conseils](#Conseils)
+- [Interface TAP OpenVPN](#Interface-Tap-OpenVPN)
+- [Mode Bridge](#Mode-Bridge)
+- [Debug](#Debug)
+  - [Cas: 'Could not Open...'](Cas "tap-Could-not-open-OpenVPN_TAP)
+
+<br>
+
 # Conseils
 - Si vous avez l'intention d'avoir plusieurs machines sous le même réseau, pensez à changer l'adresse MAC dans la ligne de commande.
 
@@ -27,7 +36,7 @@ Téléchargez [OpenVPN](https://openvpn.net/community-downloads/)
 
 <br>
 
-# Bridge
+# Mode Bridge
 Nécessite l'installation d'une [interface TAP](#Interface-TAP-OpenVPN)
 
 <br>
