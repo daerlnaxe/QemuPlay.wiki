@@ -18,4 +18,7 @@
 ## Compression
 Le gain de compression est ~80Mo soit dans les 10% entre le plus rapide et le plus performant, que ça soit entre winrar4 et winzip.
 
-La compression permet de lever tout l'espace vide.
+<br> 
+
+> [!NOTE]
+> La compression permet de lever tout l'espace vide; c'est suffisant.
