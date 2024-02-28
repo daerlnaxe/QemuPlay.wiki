@@ -1,6 +1,7 @@
 Sommaire:
 - [Introduction](#Introduction)
   - [Présentation](#Présentation)
+  - [Liens](#Liens)
   - [Lexique](#Lexique)
 - [Installation](#Installation)
   - [Base](#base)
@@ -15,7 +16,9 @@ Sommaire:
 ----
 # Introduction
 ## Présentation
-Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [Win98 On QEMU.pdf](./Win9x%20On%20QEMU%20v0.2.0.pdf) offre des explications supplémentaires si vous désirez approfondir.
+Ce tutoriel a pour but de permettre une mise en place rapide.
+
+Pour avoir des explications plus poussées voir le fichier `Win98 On Qemu.pdf` disponibles dans les liens.
 
 <br>
 
@@ -24,8 +27,9 @@ Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [W
 
 <br>
 
-## Links
-[ShaderGlass Releases](https://github.com/mausimus/ShaderGlass/releases) : Optionnel, pour améliorer le rendu via des shaders.
+## Liens
+- [ShaderGlass Releases](https://github.com/mausimus/ShaderGlass/releases) : Optionnel, pour améliorer le rendu via des shaders.
+- [Win98 On Qemu.pdf](https://github.com/daerlnaxe/QemuPlay/blob/main/Qemu2D/Win9x%20On%20QEMU%20v0.2.0.pdf)
 
 <br>
 
