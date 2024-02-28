@@ -1,8 +1,7 @@
-
-- [Présentation (Fr)](#Présentation)
-  - [Prérequis](#Prérequises)
-  - [Références](#Références)
-  - [Contenu du Package](#Contenu-Du-Package)
+Sommaire:
+- [Prérequis](#Prérequises)
+- [Références](#Références)
+- [Contenu du Package](#Contenu-Du-Package)
 
 
 ----
