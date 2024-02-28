@@ -8,7 +8,8 @@ Sommaire:
   - [Références](#Références)
 - [Contenu du Package](#Contenu-Du-Package)
   - [Au sujet de l'image HDD windows 98](#Au-sujet-de-limage-HDD-windows-98)
-  - [Au Sujet du mode Bridge](Au-sujet-du-mode-bridge)
+  - [Au Sujet du mode Bridge](#Au-sujet-du-mode-bridge)
+  - [Quelques mots...](#Quelques-mots)
 
 <br>
 
