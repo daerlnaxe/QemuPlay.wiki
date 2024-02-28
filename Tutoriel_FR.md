@@ -83,8 +83,18 @@ Fonctionnement:
 
 <br>
 
-![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/e7ee789e-f971-4a90-9e3e-023e041ad136)
-
+Exemple:
+```PowerShell
+PS E:\Temp\Qemu_Perso> .\Qemu2D.ps1
+Programme lancé depuis 'E:\Temp\Qemu_Perso'
+Choix de lancement:
+        1) Sans réseau
+        2) Réseau mode bridge
+Entrez votre choix (x: sortie): 2
+Lancement de: 'C:\Program Files\qemu\qemu-system-x86_64.exe -cpu pentium2 -m 256 -vga cirrus -drive format=raw,file="E:\Temp\Qemu_Perso\win98fr.raw" -cdrom f: -device sb16 -netdev tap,id=netw0,ifname=OpenVPN_TAP,script=no,downscript=no -device rtl8139,netdev=netw0,mac=52:55:00:d1:55:01 -usb -machine acpi=off -k fr-fr -no-reboot -display sdl'
+Lancement de ShaderGlass
+Fin de script Qemu2D
+```
 <br>
 
 > [!WARNING]
