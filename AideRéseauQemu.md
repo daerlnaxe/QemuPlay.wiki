@@ -1,6 +1,13 @@
-# Bridge
+# Interface TAP OpenVPN
+Téléchargez [OpenVPN](https://openvpn.net/community-downloads/)
+
 - Lancez l'installation d'OpenVPN, **mais n'installez que le TAP**.
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/b9faf427-ea82-440a-bb6b-25b2e1f851ec)
+
+<br>
+
+# Bridge
+Nécessite l'installation d'une [interface TAP](#Interface-TAP-OpenVPN)
 - Configuration:
   - Windows 10 :
     - Pressez les touches [Win]+[R]
