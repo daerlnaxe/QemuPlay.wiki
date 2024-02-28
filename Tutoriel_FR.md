@@ -62,7 +62,7 @@ Pour avoir des explications plus poussées voir le fichier `Win98 On Qemu.pdf` d
 
 Si vous choisissez d'installer le réseau:
 - Lancez l'installation d'OpenVPN, **mais n'installez que le TAP**.
-![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/a2d4ba1f-f496-4f18-92b0-11b6b738f9e9)
+![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/b9faf427-ea82-440a-bb6b-25b2e1f851ec)
 - Configuration:
   - Windows 10 :
     - Pressez les touches [Win]+[R]
