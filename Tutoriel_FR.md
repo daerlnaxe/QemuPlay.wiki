@@ -18,6 +18,9 @@ Sommaire:
 ## Présentation
 Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [Win98 On QEMU.pdf](./Win9x%20On%20QEMU%20v0.2.0.pdf) offre des explications supplémentaires si vous désirez approfondir.
 
+> [!NOTE]
+> Bien que ce tutoriel puisse vous paraître long, c'est en réalité très rapide et simple à mettre en œuvre, c'est très détaillé pour aider les débutants.
+
 
 <br>
 
@@ -38,11 +41,12 @@ Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [W
 <br>
 
 ### Réseau (optionnel)
+<br>
 
+> [!Note]
+> Je vous propose une connexion en mode bridge, vous pouvez accéder au net comme à toutes les machines du réseau
 
-!!! Note Je vous propose une connexion en mode bridge, vous pouvez accéder au net comme à toutes les machines du réseau
-
-
+<br>
 
 Si vous choisissez d'installer le réseau:
 - Lancez l'installation d'OpenVPN, **mais n'installez que le TAP**.
@@ -63,6 +67,7 @@ Si vous choisissez d'installer le réseau:
 
 ## Lancement
 Vous pouvez lancer en ligne de commande ou utiliser le nouveau script powershell
+
 <br>
 
 ### Lancement automatisé de QEMU
@@ -74,7 +79,10 @@ Fonctionnement:
     - Lancement avec réseau
 - Vous êtes guidé dans les étapes.
 
-!!! WARNING Si un chemin n'existe pas, vous aurez une sortie sèche sans avertissement
+<br>
+
+> [!WARNING]
+> Si un chemin n'existe pas, vous aurez une sortie sèche sans avertissement
 
 <br>
 
