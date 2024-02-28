@@ -44,6 +44,12 @@ Téléchargez [OpenVPN](https://openvpn.net/community-downloads/)
 # Mode Bridge
 Nécessite l'installation d'une [interface TAP](#Interface-TAP-OpenVPN)
 
+Caractéristiques du mode Bridge:
+- Passerelle identique pour tout le monde
+- Serveur DHCP du réseau peuvent définir l'IP
+- L'hôte à une adresse IP
+- La machine guest à sa propre IP
+
 <br>
 
 Configuration pour le mode Bridge
