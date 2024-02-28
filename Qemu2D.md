@@ -7,10 +7,10 @@ Author: Alexandre CODOUL aka Daerlnaxe
   - [(FR) Présentation](./Presentation_FR)
 - [Changements](#ChangeLog)
 
+<br>
+<br>
 
 ----
-
-
 
 # Changements
 - v0.3.0: 
