@@ -47,6 +47,7 @@ Le package contient tout le nécessaire mais vous pouvez aussi télécharger sur
 - [ShaderGlass](https://github.com/mausimus/ShaderGlass) pour améliorer le rendu
 - QEMU Qui permet de créer une machine virtuelle (le premier tuto a été fait avec la version 6.2)
 - Un fichier PowerShell permettant un lancement simplifié
+- Un fichier PDF pour en apprendre plus sur QEMU + des explications pour utiliser le DOS et faire des partitions.
 
 <br>
 <br>
