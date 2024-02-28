@@ -38,6 +38,7 @@ Exemples de lancement
 ## Shader Glass
 ### Régler ShaderGlass
 - Input
+  - Choisir la fenêtre QEMU
   - PixeSize : x1
 - Output
   - Mode: Glass
