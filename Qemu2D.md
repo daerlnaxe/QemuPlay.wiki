@@ -3,9 +3,11 @@
 - [Presentation (En)](#Presentation)
   - [Prerequises](#Prerequises)
   - [References](#References)
+  - Content Pakage
 - [Présentation (Fr)](#Présentation)
   - [Prérequis](#Prérequises)
   - [Références](#Références)
+  - [Contenu du Package](#Contenu-Du-Package)
 
 <br>
 
@@ -79,6 +81,8 @@ Le package contient tout le nécessaire mais vous pouvez aussi télécharger sur
 - [ShaderGlass](https://github.com/mausimus/ShaderGlass) pour améliorer le rendu
 - QEMU Qui permet de créer une machine virtuelle (le premier tuto a été fait avec la version 6.2)
 - Un fichier PowerShell permettant un lancement simplifié
+
+<br>
 
 > [!IMPORTANT]
 > Depuis la version 0.3 l'image HDD Windows est à part.
