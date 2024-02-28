@@ -71,4 +71,16 @@ Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afi
 - [Video Online](http://www.youtube.com/watch?v=rqZagp_78ZE)
 - [Téléchargement du package](https://app.mediafire.com/0h1koc37bbeo5)
 
+<br>
+
+## Contenu du package
+Le package contient tout le nécessaire mais vous pouvez aussi télécharger sur les sites:
+- ~~Une image de disque dur préinstallé Windows 98 : win98fr.raw~~ > plus depuis la version 0.3
+- [ShaderGlass](https://github.com/mausimus/ShaderGlass) pour améliorer le rendu
+- QEMU Qui permet de créer une machine virtuelle (le premier tuto a été fait avec la version 6.2)
+- Un fichier PowerShell permettant un lancement simplifié
+
+> [!IMPORTANT]
+> Depuis la version 0.3 l'image HDD Windows est à part.
+
 ----
