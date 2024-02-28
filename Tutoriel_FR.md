@@ -1,13 +1,17 @@
 Sommaire:
-- [Présentation](#Présentation)
+- [Introduction](#Introduction)
+  - [Présentation](#Présentation)
   - [Lexique](#Lexique)
 - [Installation](#Installation)
+  - [Base](#base)
   - [Réseau (Optionnel)](#réseau-optionnel)
-  - [Lancement][#Lancement]
+  - [Optimisation Grahphique (Optionnel)](#optimisation-graphique-optionnel)
+- [Lancement][#Lancement]
 
 <br>
 
 ----
+# Introduction
 ## Présentation
 Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [Win98 On QEMU.pdf](./Win9x%20On%20QEMU%20v0.2.0.pdf) offre des explications supplémentaires si vous désirez approfondir.
 
