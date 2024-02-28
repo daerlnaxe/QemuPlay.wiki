@@ -10,7 +10,15 @@ Author: Alexandre CODOUL aka Daerlnaxe
 <br>
 <br>
 
+
+
 ----
+# Memo
+Never Foget / Ne jamais oublier
+- FullScreen Qemu : Ctrl + Alt + G
+- Fullscreen ShaderGlass: Ctrl + Shift + G
+
+<br>
 
 # Changements
 - v0.3.0: 
