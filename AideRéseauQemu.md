@@ -1,2 +1,25 @@
 # Bridge
+- Lancez l'installation d'OpenVPN, **mais n'installez que le TAP**.
+![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/b9faf427-ea82-440a-bb6b-25b2e1f851ec)
+- Configuration:
+  - Windows 10 :
+    - Pressez les touches [Win]+[R]
+    - Taper 
+    ```
+    ncpa.cpl
+    ```
+    - Lancer   
+  - Windows 11 : Panneau de configuration → Réseau et Internet → Centre Réseau et partage → Modifier paramètres de la carte
+- Renommez votre connexion (j'ai pris OpenVPN_TAP)
+- Sélectionnez votre carte réseau ainsi que le TAP, faites un clic droit et utilisez "Ajouter un pont"
+![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/76e1998d-f890-45b2-bf2d-212e7c2087f3)
+- Editez les propriétés du pont pour configurer l'IPv4 en Statique (Important)
+
+<br>
+
+> [!Note] 
+> Normalement tout est opérationnel
+> Si QEMU bloque: "tap: Could not open 'OpenVPN_TAP'"
+
+
 ## Cas "tap: Could not open 'OpenVPN_TAP'"
