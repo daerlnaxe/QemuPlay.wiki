@@ -50,3 +50,5 @@ Guest
 - L'hôte à une adresse IP
 - La machine guest à sa propre IP
  
+### Mise en place
+- Télécharger OpenVpn
