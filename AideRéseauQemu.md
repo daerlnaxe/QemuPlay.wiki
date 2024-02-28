@@ -7,6 +7,11 @@ Sommaire
 
 <br>
 
+----
+# Modes
+
+<br>
+
 # Conseils
 - Si vous avez l'intention d'avoir plusieurs machines sous le même réseau, pensez à changer l'adresse MAC dans la ligne de commande.
 
