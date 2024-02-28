@@ -76,6 +76,8 @@ Si vous choisissez d'installer le réseau:
 - Sélectionnez votre carte réseau ainsi que le TAP, faites un clic droit et utilisez "Ajouter un pont"
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/76e1998d-f890-45b2-bf2d-212e7c2087f3)
 
+<br>
+
 > [!Note] 
 > Normalement tout est opérationnel
 > Si QEMU bloque: "tap: Could not open 'OpenVPN_TAP'"
