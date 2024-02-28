@@ -15,8 +15,6 @@ Author: Alexandre CODOUL aka Daerlnaxe
 
 <br>
 
-<details>
-  <summary>Click me</summary>
 
 
 # Presentation
@@ -45,7 +43,7 @@ The purpose of this package is to allow you to create a virtual machine under QE
 
 <br>
 <br>
-</details>
+
 
 ----
 # Présentation
