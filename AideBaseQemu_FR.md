@@ -24,6 +24,10 @@ Différents mode:
   - Dialogue avec les machines du réseau impossible
 
 ### Partage de connexion
+Configuration carte réseau physique Hôte  
+![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/3ac6d10e-6adf-4886-8e6f-3f7e6d9bded2)
+
+
 Host  
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/8b2cab7d-5c93-4369-a684-3cd63115a01d)
 
