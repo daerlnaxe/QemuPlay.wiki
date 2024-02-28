@@ -1,11 +1,16 @@
+# Présentation
+
+<br>
+
 Sommaire:
+- [A Propos](#A-Propos)
 - [Prérequis](#Prérequises)
 - [Références](#Références)
 - [Contenu du Package](#Contenu-Du-Package)
 
 
 ----
-# Présentation
+# A Propos
 Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afin de jouer aux jeux en 2D demandant Windows98 ainsi que d'avoir des shaders au dessus pour améliorer le rendu.
 
 
@@ -17,7 +22,7 @@ Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afi
 
 <br>
 
-## Prérequis
+# Prérequis
 - Windows x64.
 - Une clé d'activation pour windows 98.
 - Machines de test
@@ -26,7 +31,7 @@ Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afi
 
 <br>
 
-## Références
+# Références
 - [Video Online](http://www.youtube.com/watch?v=rqZagp_78ZE)
 - [Téléchargement du package](https://app.mediafire.com/0h1koc37bbeo5)
 
@@ -39,6 +44,7 @@ Le package contient tout le nécessaire mais vous pouvez aussi télécharger sur
 - QEMU Qui permet de créer une machine virtuelle (le premier tuto a été fait avec la version 6.2)
 - Un fichier PowerShell permettant un lancement simplifié
 
+<br>
 <br>
 
 > [!IMPORTANT]
