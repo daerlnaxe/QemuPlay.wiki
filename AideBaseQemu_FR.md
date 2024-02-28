@@ -24,3 +24,5 @@ Différents mode:
   - Dialogue avec les machines du réseau impossible
 
 ### Partage de connexion
+Guest
+![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/cc9ac67d-263c-4079-93ab-4bf7098ddea4)
