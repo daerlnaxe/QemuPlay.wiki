@@ -3,7 +3,7 @@ Ce package a pour but de permettre de créer une machine virtuelle sous QEMU afi
 
 <br>
 
-Version du tutoriel: 0.3~
+Version du tutoriel: 0.3  
 Auteur: Alexandre CODOUL aka Daerlnaxe
 
 
