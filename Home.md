@@ -6,3 +6,24 @@ Sommaire
 - [Qemu2D](./Qemu2D)
 - [Qemu3DFX](./Qemu3DFX)
 - [ArchW98](./ArchW98)
+
+
+
+# Changements
+- v0.3.0: 
+    - Dissociation paquet/image
+    - Refonte du tutoriel pour être plus accessible + ajout au package.
+    - Tests avec la version compilée QEMU du 24/122023
+    - `-sdl` devient `-display sdl`
+    - Modification du drivers pour la carte graphique cirrus
+        - Retour vers les drivers 1.12|1.31
+        - Le panneau pour régler l'affichage est de nouveau disponible.
+        - Erreur sur l'explorer n'arrive plus
+    - ShaderGlass v0.9
+    - Script powershell pour lancement facilité.
+    - Bug connu, les symboles réduire, agrandir, fermer, question, sont indisponibles
+        - Clic droit sur le bureau &rarr; Propriétés
+        - Onglet apparence
+        - Choisir une apparence, ou une police.
+- v0.2.0: Version fr, lanceur i386
+- v0.1.0: Version us, lanceur x86_64
