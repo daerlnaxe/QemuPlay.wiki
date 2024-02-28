@@ -48,7 +48,11 @@ Nécessite l'installation d'une [interface TAP](#Interface-TAP-OpenVPN)
 
 <br>
 
-Configuration carte réseau physique Hôte  
+Configuration carte réseau physique Hôte
+- Aller sur la connexion de la carte physique
+- Clic droit &larr; Propriétés
+- Aller sur l'onglet `Partage`
+- Configurer ainsi, en permettant le partage pour la connexion "TAP"
 ![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/3ac6d10e-6adf-4886-8e6f-3f7e6d9bded2)
 
 <br>
