@@ -1,10 +1,17 @@
-- [Presentation (En)](#Presentation)
-  - [Prerequises](#Prerequises)
-  - [References](#References)
-  - Content Pakage
-
-
 # Presentation
+
+<br>
+
+Summary:
+- [A Propos](#A-Propos)
+- [Prerequises](#Prerequises)
+- [References](#References)
+- Content Pakage
+
+
+<hr>
+
+# A Propos
 The purpose of this package is to allow you to create a virtual machine under QEMU in order to play 2D games requiring Windows98. In addition you could have shaders on top to improve rendering.
 
 
