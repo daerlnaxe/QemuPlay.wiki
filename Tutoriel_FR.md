@@ -62,6 +62,7 @@ Pour avoir des explications plus poussées voir le fichier `Win98 On Qemu.pdf` d
 
 Si vous choisissez d'installer le réseau:
 - Lancez l'installation d'OpenVPN, **mais n'installez que le TAP**.
+![image](https://github.com/daerlnaxe/QemuPlay/assets/18460858/a2d4ba1f-f496-4f18-92b0-11b6b738f9e9)
 - Configuration:
     - Windows 10 : Panneau de configuration → Réseau et Internet → Modifier les options d’adaptateur
     - Windows 11 : Panneau de configuration → Réseau et Internet → Centre Réseau et partage → Modifier paramètres de la carte
