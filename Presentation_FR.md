@@ -85,12 +85,3 @@ Normalement j'ai effacé mes traces ainsi que les anciens jeux, si vous constate
 
 Tout a été vérifié par VirusTotal et ma propre édition de Kaspersky, je ne pourrais pas être tenu pour responsable en cas de soucis.
 
-<br>
-
-
-Projet **ArchW98** : C'est un projet en cours de développement une clé usb à plugger sur n'importe quelle machine sans intervention spécifique de l'utiisateur afin de lancer Windows98. Projet fonctionnel visible sur 
-
-[Démo du Projet ArchW98](https://www.youtube.com/watch?v=MZzoFQTkN9M&t=1s)
-
-<br>
-<hr>
