@@ -1,3 +1,8 @@
+# Conseils
+- Si vous avez l'intention d'avoir plusieurs machines sous le même réseau, pensez à changer l'adresse MAC dans la ligne de commande.
+
+<br>
+
 # Interface TAP OpenVPN
 Téléchargez [OpenVPN](https://openvpn.net/community-downloads/)
 
