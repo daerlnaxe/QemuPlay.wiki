@@ -22,6 +22,10 @@ Ce tutoriel a pour but de permettre une mise en place rapide, mais le fichier [W
 > [!NOTE]
 > Bien que ce tutoriel puisse vous paraître long, c'est en réalité très rapide et simple à mettre en œuvre, c'est très détaillé pour aider les débutants.
 
+<br>
+
+## Links
+[ShaderGlass Releases](https://github.com/mausimus/ShaderGlass/releases) : Optionnel, pour améliorer le rendu via des shaders.
 
 <br>
 
