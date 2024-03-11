@@ -20,7 +20,11 @@ Non exhaustif
 
 
 <br>
-
 <hr>
+
 # Medias amovibles
 ## Changement du CD-Rom
+
+Procédure:
+- Identification des médias disponibles, taper `info block` 
+![2024-03-11_18h21_52](https://github.com/daerlnaxe/QemuPlay/assets/18460858/e5220602-160f-4b1e-9b23-45c0cb2957ee)
