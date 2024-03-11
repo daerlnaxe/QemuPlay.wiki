@@ -33,9 +33,9 @@ Procédure:
 <br>
 
 Exemple de résultat avec la commande
-- Partie console
+- Partie console  
 ![2024-03-11_18h26_30](https://github.com/daerlnaxe/QemuPlay/assets/18460858/72f13674-bcde-4e76-877d-a1485c14c0ae)
-- Changement automatique dans Windows 98
+- Changement automatique dans Windows 98  
 ![2024-03-11_18h27_11](https://github.com/daerlnaxe/QemuPlay/assets/18460858/b005e813-7dbf-480e-a7bb-be4ffd713a6b)
 
 
