@@ -14,3 +14,7 @@ Je précise que je n'encourage aucunement le piratage et surtout ce qu'on appell
 
 ----------- DRAFT
 Cirrus Logic GD5446
+
+Bug 1.3 ?
+- Exe qui posent problème
+- Bouton en haut pour réduire, maximiser, fermer.
