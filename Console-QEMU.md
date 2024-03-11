@@ -30,7 +30,12 @@ Procédure:
 ![2024-03-11_18h21_52](https://github.com/daerlnaxe/QemuPlay/assets/18460858/e5220602-160f-4b1e-9b23-45c0cb2957ee)
 - Pour changer le CD-Rom désigné par `ide1-cd0`, taper `change ide1-cd0 <lien vers l'image|lecteur>`
 
+<br>
+
+Exemple de résultat avec la commande
+- Partie console
 ![2024-03-11_18h26_30](https://github.com/daerlnaxe/QemuPlay/assets/18460858/72f13674-bcde-4e76-877d-a1485c14c0ae)
+- Changement automatique dans Windows 98
 ![2024-03-11_18h27_11](https://github.com/daerlnaxe/QemuPlay/assets/18460858/b005e813-7dbf-480e-a7bb-be4ffd713a6b)
 
 
