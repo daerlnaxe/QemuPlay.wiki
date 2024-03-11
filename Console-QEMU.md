@@ -11,6 +11,8 @@ Dans la console taper `help`
 
 Pour obtenir de l'aide sur une commande précise taper `help <commande>`
 
+<br>
+
 ## Liste des commandes
 Non exhaustif
 
@@ -18,6 +20,7 @@ Non exhaustif
 
 
 <br>
+
 <hr>
 # Medias amovibles
 ## Changement du CD-Rom
