@@ -8,6 +8,7 @@ Home
     - [ShaderGlass](./AideShaderGlass_FR)
     - [Réseau QEMU](./AideRéseauQemu)
   - Annexes
+    - [Console QEMU](https://github.com/daerlnaxe/QemuPlay/wiki/Console-QEMU)
   - Development
     - [PowerShell Script](./Qemu2D_Script)
     - [Images HDD](./Images_HDD)
