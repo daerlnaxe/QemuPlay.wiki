@@ -3,7 +3,7 @@
 ====
 .Home
 * link:./Qemu2D[Qemu2D]
-** link:../Presentation_EN[(EN) Presentation]
+** link:./Presentation_EN[(EN) Presentation]
 ====
 
 .Français
