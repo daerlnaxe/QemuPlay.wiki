@@ -2,7 +2,7 @@
 [%collapsible%open]
 ====
 .Home
-* link:../Qemu2D[Qemu2D]
+* link:./Qemu2D[Qemu2D]
 ** link:../Presentation_EN[(EN) Presentation]
 ====
 
