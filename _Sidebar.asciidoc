@@ -4,6 +4,8 @@
 .Home
 * link:./Qemu2D[Qemu2D]
 ** link:./Presentation_EN[(EN) Presentation]
+* link:./Qemu3DFX[Qemu3DFX]
+* link:./ArchW98[ArchW98]
 ====
 
 .Français
@@ -16,13 +18,15 @@
 *** link:./Aide_FR[Aide]
 **** link:./AideBaseQemu_FR[Base Qemu]
 **** link:./AideShaderGlass_FR[ShaderGlass]
-====
-** Development
-*** link:./Qemu2D_Script[PowerShell Script]
-*** link:./Images_HDD[Images HDD]
 * link:./Qemu3DFX[Qemu3DFX]
 * link:./ArchW98[ArchW98]
 * QEMU Aide/Help
 ** link:./Aide_Params_QEMU_FR[Paramètres QEMU]
 ** link:.Console-QEMU[Console QEMU]
 ** link:./AideRéseauQemu[Réseau QEMU]
+====
+
+.Development
+*** link:./Qemu2D_Script[PowerShell Script]
+*** link:./Images_HDD[Images HDD]
+
