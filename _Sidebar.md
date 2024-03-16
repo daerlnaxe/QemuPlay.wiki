@@ -15,4 +15,4 @@ Home
 - [Qemu3DFX](./Qemu3DFX)
 - [ArchW98](./ArchW98)
 - [QEMU]  
-  -[(FR) Aide QEMU](./Aide_QEMU_FR)
+  -[(FR) Aide QEMU](./Aide_Params_QEMU_FR)
