@@ -1,12 +1,20 @@
 Home
 
 * link:../Qemu2D[Qemu2D]
+.English
+[%collapsible%open]
+====
 ** link:../Presentation_EN[(EN) Presentation]
+====
+.Français
+[%collapsible%open]
+====
 ** link:../Presentation_FR[(FR) Présentation]  
 *** link:../Tutoriel_FR[(FR) Tutoriel]
 *** link:../Aide_FR[(FR) Aide]
 **** link:../AideBaseQemu_FR[Base Qemu]
 **** link:../AideShaderGlass_FR[ShaderGlass]
+====
 ** Development
 *** link:../Qemu2D_Script[PowerShell Script]
 *** link:../Images_HDD[Images HDD]
