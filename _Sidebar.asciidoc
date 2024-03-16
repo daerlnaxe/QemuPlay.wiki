@@ -1,7 +1,10 @@
 Home
 - [Qemu2D](./Qemu2D)
   - [(EN) Presentation](./Presentation_EN)
-  - [(FR) Présentation](./Presentation_FR)
+details>
+<summary>*French*</summary>
+  < 
+- [(FR) Présentation](./Presentation_FR)  
   - [(FR) Tutoriel](./Tutoriel_FR)
   - [(FR) Aide](./Aide_FR)
     - [Base Qemu](./AideBaseQemu_FR)
@@ -9,6 +12,8 @@ Home
   - Development
     - [PowerShell Script](./Qemu2D_Script)
     - [Images HDD](./Images_HDD)
+</details> 
+
 - [Qemu3DFX](./Qemu3DFX)
 - [ArchW98](./ArchW98)
 - [QEMU Aide/Help]  
