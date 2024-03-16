@@ -8,7 +8,7 @@ Home
     - [ShaderGlass](./AideShaderGlass_FR)
     - [Réseau QEMU](./AideRéseauQemu)
   - Annexes
-    - [Console QEMU](https://github.com/daerlnaxe/QemuPlay/wiki/Console-QEMU)
+
   - Development
     - [PowerShell Script](./Qemu2D_Script)
     - [Images HDD](./Images_HDD)
@@ -16,3 +16,4 @@ Home
 - [ArchW98](./ArchW98)
 - [QEMU Aide/Help]  
   - [(FR) Paramètres QEMU](./Aide_Params_QEMU_FR)
+  - [(FR) Console QEMU](https://github.com/daerlnaxe/QemuPlay/wiki/Console-QEMU)
