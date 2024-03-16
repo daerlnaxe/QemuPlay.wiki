@@ -6,7 +6,6 @@ Home
   - [(FR) Aide](./Aide_FR)
     - [Base Qemu](./AideBaseQemu_FR)
     - [ShaderGlass](./AideShaderGlass_FR)
-    - [Réseau QEMU](./AideRéseauQemu)
   - Development
     - [PowerShell Script](./Qemu2D_Script)
     - [Images HDD](./Images_HDD)
@@ -15,3 +14,4 @@ Home
 - [QEMU Aide/Help]  
   - [(FR) Paramètres QEMU](./Aide_Params_QEMU_FR)
   - [(FR) Console QEMU](https://github.com/daerlnaxe/QemuPlay/wiki/Console-QEMU)
+  - [(FR) Réseau QEMU](./AideRéseauQemu)
