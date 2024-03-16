@@ -27,6 +27,8 @@
 ====
 
 .Development
+[%collapsible]
+====
 *** link:./Qemu2D_Script[PowerShell Script]
 *** link:./Images_HDD[Images HDD]
-
+====
