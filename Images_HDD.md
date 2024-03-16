@@ -22,15 +22,24 @@
 - [x] Lancement après copie de l'image >> Erreur
 - [x] Lancement durant la copie de l'image, puis lancement après >> Erreur, impossible de relancer l'image.
 
-{nbsp}
+<br>
 
 ## Compression
 Le gain de compression est ~80Mo soit dans les 10% entre le plus rapide et le plus performant, que ça soit entre winrar4 et winzip.
 
-safe:
-:WARNING: test
-:safe
-
+<br<
 
 > [!NOTE]
 > La compression permet de lever tout l'espace vide; c'est suffisant.
+
+
+# Materiel
+# Cartes Video
+## Cirrus Logic GD5446
+
+Bugs:
+- Drivers 1.31
+  - Exe qui posent problème DDraw16.dll
+  - Bouton en haut pour réduire, maximiser, fermer.
+- Drivers 1.4
+  - Exe qui posent problème DDraw16.dll
