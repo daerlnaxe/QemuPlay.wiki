@@ -1,5 +1,7 @@
 # TODO
 - [ ] Include parameter for ShaderGlass in JSon
+- [x] Functions
+- [x] Adding VGA Card choice
 
 <br>
 
