@@ -1,8 +1,11 @@
-<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+# Table of contents
 
+- [TODO](#todo)
+- [Etude](#etude)
+  - [Contrôles d'intégrité de l'image HDD](#contrles-dintgrit-de-limage-hdd)
+  - [Compression](#compression)
 
-
-<!-- TOC end -->
+<br>
 
 # TODO
 - [ ] Vérifier dans le temps pour la taille du disque
