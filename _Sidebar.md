@@ -14,5 +14,5 @@ Home
     - [Images HDD](./Images_HDD)
 - [Qemu3DFX](./Qemu3DFX)
 - [ArchW98](./ArchW98)
-- [QEMU]  
-  -[(FR) Aide QEMU](./Aide_Params_QEMU_FR)
+- [QEMU Aide/Help]  
+  - [(FR) Paramètres QEMU](./Aide_Params_QEMU_FR)
