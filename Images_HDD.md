@@ -1,4 +1,8 @@
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
+
+
+<!-- TOC end -->
 
 # TODO
 - [ ] Vérifier dans le temps pour la taille du disque
