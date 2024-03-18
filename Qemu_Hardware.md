@@ -1,7 +1,24 @@
-Video Cards:
-- none   : no graphic card"
+Cartes:
+- none   : rien
 - std    : standard VGA (default) - can work with JHL project"
 - cirrus : Cirrus VGA (5446, a classic) - problems ?"
 - vmware : VMWare SVGA"
 - qxl    : QXL VGA"
 - virtio : Virtio VGA"
+
+
+Cartes son:
+name "AC97", bus PCI, alias "ac97", desc "Intel 82801AA AC97 Audio"
+name "adlib", bus ISA, desc "Yamaha YM3812 (OPL2)"
+name "cs4231a", bus ISA, desc "Crystal Semiconductor CS4231A"
+name "ES1370", bus PCI, alias "es1370", desc "ENSONIQ AudioPCI ES1370"
+name "gus", bus ISA, desc "Gravis Ultrasound GF1"
+name "hda-duplex", bus HDA, desc "HDA Audio Codec, duplex (line-out, line-in)"
+name "hda-micro", bus HDA, desc "HDA Audio Codec, duplex (speaker, microphone)"
+name "hda-output", bus HDA, desc "HDA Audio Codec, output-only (line-out)"
+name "ich9-intel-hda", bus PCI, desc "Intel HD Audio Controller (ich9)"
+name "intel-hda", bus PCI, desc "Intel HD Audio Controller (ich6)"
+name "sb16", bus ISA, desc "Creative Sound Blaster 16"
+name "usb-audio", bus usb-bus
+name "virtio-sound-device", bus virtio-bus
+name "virtio-sound-pci", bus PCI, alias "virtio-sound", desc "Virtio Sound"
