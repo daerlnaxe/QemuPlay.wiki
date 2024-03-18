@@ -8,6 +8,8 @@ Cartes:
 
 
 Cartes son:
+- none   : rien
+- sb16   : Creative Sound Blaster 16, bus isa (peut poser problème)
 name "AC97", bus PCI, alias "ac97", desc "Intel 82801AA AC97 Audio"
 name "adlib", bus ISA, desc "Yamaha YM3812 (OPL2)"
 name "cs4231a", bus ISA, desc "Crystal Semiconductor CS4231A"
@@ -18,7 +20,7 @@ name "hda-micro", bus HDA, desc "HDA Audio Codec, duplex (speaker, microphone)"
 name "hda-output", bus HDA, desc "HDA Audio Codec, output-only (line-out)"
 name "ich9-intel-hda", bus PCI, desc "Intel HD Audio Controller (ich9)"
 name "intel-hda", bus PCI, desc "Intel HD Audio Controller (ich6)"
-name "sb16", bus ISA, desc "Creative Sound Blaster 16"
+
 name "usb-audio", bus usb-bus
 name "virtio-sound-device", bus virtio-bus
 name "virtio-sound-pci", bus PCI, alias "virtio-sound", desc "Virtio Sound"
