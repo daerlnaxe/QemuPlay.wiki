@@ -8,6 +8,7 @@ Cartes:
 - qxl    : QXL VGA"
 - virtio : Virtio VGA"
 
+(- device `ati-vga` 2 ati rage pro)
 
 Cartes son:
 - none   : rien
