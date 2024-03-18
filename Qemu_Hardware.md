@@ -10,6 +10,9 @@ Cartes:
 Cartes son:
 - none   : rien
 - sb16   : Creative Sound Blaster 16, bus isa (peut poser problème)
+
+<br> 
+
 name "AC97", bus PCI, alias "ac97", desc "Intel 82801AA AC97 Audio"
 name "adlib", bus ISA, desc "Yamaha YM3812 (OPL2)"
 name "cs4231a", bus ISA, desc "Crystal Semiconductor CS4231A"
