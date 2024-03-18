@@ -21,6 +21,17 @@ Never Foget / Ne jamais oublier
 
 <br>
 
+
+# Changelog
+## PowerShell script
+- v0.3
+  - Video card choice added in configuration
+  - Code splitted in functions and modifications about the configuration verifications
+
+
+
+<br>
+
 # Changements
 - v0.3.0: 
     - Dissociation paquet/image
