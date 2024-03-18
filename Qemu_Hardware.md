@@ -1,8 +1,9 @@
 Cartes:
 - none   : rien
-- std    : standard VGA (default) - can work with JHL project"
+- std    : standard VGA (default) - can work with [JHRobotics SoftGpu](https://github.com/JHRobotics/softgpu)
+  - Windows Host : Tested with SoftGpu, little problem on display settings but work by trying several times.
 - cirrus : Cirrus VGA (5446, a classic):
-  - Drivers 1.41 : bug display settings
+  - Windows Host : Drivers 1.41 : bug display settings
 - vmware : VMWare SVGA"
 - qxl    : QXL VGA"
 - virtio : Virtio VGA"
