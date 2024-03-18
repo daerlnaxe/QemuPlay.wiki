@@ -1,7 +1,8 @@
 Cartes:
 - none   : rien
 - std    : standard VGA (default) - can work with JHL project"
-- cirrus : Cirrus VGA (5446, a classic) - problems ?"
+- cirrus : Cirrus VGA (5446, a classic):
+  - Drivers 1.41 : bug display settings
 - vmware : VMWare SVGA"
 - qxl    : QXL VGA"
 - virtio : Virtio VGA"
