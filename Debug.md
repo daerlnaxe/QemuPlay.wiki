@@ -14,3 +14,5 @@ tried:
 Testé avec succès avec le driver 2d de JH Robotics.
 
 On peut réafficher l'icone dans le systray, à partir de là en cliquant sur l'icone on contourne l'erreur, on peut relancer le panneau sans problème.
+
+J'avais fait avant un msconfig en rédiusant le vga a 640x480 sans succès. J'ai également enlevé tout le matos en double via le mode sans échec.
