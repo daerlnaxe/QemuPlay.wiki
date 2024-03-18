@@ -21,7 +21,7 @@
 * link:./Qemu3DFX[Qemu3DFX]
 * link:./ArchW98[ArchW98]
 * QEMU Aide/Help
-** xref:./Qemu_Hardware[]
+** xref::./Qemu_Hardware[]
 ** link:./Aide_Params_QEMU_FR[Paramètres QEMU]
 ** link:.Console-QEMU[Console QEMU]
 ** link:./AideRéseauQemu[Réseau QEMU]
