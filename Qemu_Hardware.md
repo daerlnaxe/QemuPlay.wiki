@@ -10,6 +10,8 @@
 
 (- device `ati-vga` 2 ati rage pro)
 
+<br>
+
 # Cartes son:
 - none   : rien
 - sb16   : Creative Sound Blaster 16, bus isa (peut poser problème)
@@ -31,6 +33,8 @@ name "intel-hda", bus PCI, desc "Intel HD Audio Controller (ich6)"
 name "usb-audio", bus usb-bus
 name "virtio-sound-device", bus virtio-bus
 name "virtio-sound-pci", bus PCI, alias "virtio-sound", desc "Virtio Sound"
+
+<br>
 
 # Cartes réseaux
 - e1000  : 10/100/1000Mb (pci)
