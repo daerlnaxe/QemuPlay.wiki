@@ -1,4 +1,4 @@
-#Cartes videos:
+# Cartes videos:
 - none   : rien
 - std    : standard VGA (default) - can work with [JHRobotics SoftGpu](https://github.com/JHRobotics/softgpu)
   - Windows Host : Tested with SoftGpu, little problem on display settings but work by trying several times.
@@ -10,7 +10,7 @@
 
 (- device `ati-vga` 2 ati rage pro)
 
-#Cartes son:
+# Cartes son:
 - none   : rien
 - sb16   : Creative Sound Blaster 16, bus isa (peut poser problème)
 
