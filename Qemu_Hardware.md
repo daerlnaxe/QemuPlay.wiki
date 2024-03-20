@@ -1,4 +1,4 @@
-Cartes:
+#Cartes videos:
 - none   : rien
 - std    : standard VGA (default) - can work with [JHRobotics SoftGpu](https://github.com/JHRobotics/softgpu)
   - Windows Host : Tested with SoftGpu, little problem on display settings but work by trying several times.
@@ -10,12 +10,13 @@ Cartes:
 
 (- device `ati-vga` 2 ati rage pro)
 
-Cartes son:
+#Cartes son:
 - none   : rien
 - sb16   : Creative Sound Blaster 16, bus isa (peut poser problème)
 
 <br> 
 
+draft
 name "AC97", bus PCI, alias "ac97", desc "Intel 82801AA AC97 Audio"
 name "adlib", bus ISA, desc "Yamaha YM3812 (OPL2)"
 name "cs4231a", bus ISA, desc "Crystal Semiconductor CS4231A"
@@ -30,3 +31,6 @@ name "intel-hda", bus PCI, desc "Intel HD Audio Controller (ich6)"
 name "usb-audio", bus usb-bus
 name "virtio-sound-device", bus virtio-bus
 name "virtio-sound-pci", bus PCI, alias "virtio-sound", desc "Virtio Sound"
+
+# Cartes réseaux
+- e1000  : 10/100/1000Mb (pci)
