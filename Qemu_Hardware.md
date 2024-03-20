@@ -37,5 +37,5 @@ name "virtio-sound-pci", bus PCI, alias "virtio-sound", desc "Virtio Sound"
 <br>
 
 # Cartes réseaux
-- e1000  : 10/100/1000Mb (pci)
-- RTL8139 : 100 mbps
+- e1000  : 10/100/1000Mb (pci) 
+- RTL8139 : 100 mbps (1997)
