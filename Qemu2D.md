@@ -27,7 +27,7 @@ Login/Passwords:
 
 <br>
 
-> [!DANGER]
+> [!WARNING]  
 > Change this passwords on the first connection / Changez ces passwords à la première connexion
 
 <br>
