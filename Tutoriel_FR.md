@@ -10,6 +10,7 @@ Sommaire:
   - [Lancement Automatisé](#lancement-automatisé-de-qemu)
   - [Lancement Manuel](#lancement-manuel-de-qemu)
   - [Optimisation du rendu Graphique](#optimisation-du-rendu)
+- [A Faire](#A-Faire)
 - [Aide](#Aide)
 
 <br>
@@ -144,3 +145,8 @@ Manipulation
     - Mettez ShaderGlass en plein écran avec CTRL+Shift+G
 
 <br>
+
+# A Faire
+Dès la connexion:
+- Changez votre mot de passe réseau
+- Changez le mot de passe de typsoft ftp server
