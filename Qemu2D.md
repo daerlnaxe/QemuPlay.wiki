@@ -22,8 +22,13 @@ Never Foget / Ne jamais oublier
 <br>
 
 Login/Passwords:
-- Windows Main account / Compte principal Windows : 1234 **(change it !!!)**
-- Typsoft FTP server : Admin/!1234* **(change it !!!)**
+- Windows Main account / Compte principal Windows : 1234
+- Typsoft FTP server : Admin/!1234*
+
+<br>
+
+> [!DANGER]
+> Change this passwords on the first connection / Changez ces passwords à la première connexion
 
 <br>
 
