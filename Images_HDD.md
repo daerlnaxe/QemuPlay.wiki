@@ -14,6 +14,10 @@
 <br>
 
 # Etude
+## Références
+### Drivers
+- [Vogons](http://vogonsdrivers.com/index.php?catid=1&menustate=0,0)
+
 ## Contrôles d'intégrité de l'image HDD
 - [x] Stop : ok
 - [x] Reboot : ok
