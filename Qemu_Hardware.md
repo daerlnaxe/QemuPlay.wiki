@@ -15,14 +15,15 @@
 # Cartes son:
 - none   : rien
 - sb16   : Creative Sound Blaster 16, bus isa (peut poser problème)
+- AC97 : Intel 82801AA AC97 Audio, bus PCI, alias "ac97" (1999)
+- ES1370 : ENSONIQ AudioPCI ES1370, bus PCI
+
 
 <br> 
 
 draft
-name "AC97", bus PCI, alias "ac97", desc "Intel 82801AA AC97 Audio"
 name "adlib", bus ISA, desc "Yamaha YM3812 (OPL2)"
 name "cs4231a", bus ISA, desc "Crystal Semiconductor CS4231A"
-name "ES1370", bus PCI, alias "es1370", desc "ENSONIQ AudioPCI ES1370"
 name "gus", bus ISA, desc "Gravis Ultrasound GF1"
 name "hda-duplex", bus HDA, desc "HDA Audio Codec, duplex (line-out, line-in)"
 name "hda-micro", bus HDA, desc "HDA Audio Codec, duplex (speaker, microphone)"
