@@ -16,7 +16,7 @@
 - none   : rien
 - sb16   : Creative Sound Blaster 16, bus isa (peut poser problème)
 - AC97 : Intel 82801AA AC97 Audio, bus PCI, alias "ac97" (1999)
-- ES1370 : ENSONIQ AudioPCI ES1370, bus PCI
+- ES1370 : ENSONIQ AudioPCI ES1370, bus PCI (1997)
 
 
 <br> 
