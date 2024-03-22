@@ -21,6 +21,12 @@ Never Foget / Ne jamais oublier
 
 <br>
 
+Login/Passwords:
+- Windows Main account / Compte principal Windows : 1234 **(change it !!!)**
+- Typsoft FTP server : Admin/!1234* **(change it !!!)**
+
+<br>
+
 
 # Changelog
 ## PowerShell script
