@@ -35,9 +35,13 @@ Le gain de compression est ~80Mo soit dans les 10% entre le plus rapide et le pl
 <br>
 <hr>
 
+#Caractéristiques
+# Logiciel
+- serveur ftp gratuit (Typsoft FTP server)(https://web.archive.org/web/20080318154239/http://en.typsoft.com/)
+
 # Materiel
-# Cartes Video
-## Cirrus Logic GD5446
+## Cartes Video
+### Cirrus Logic GD5446
 
 Bugs:
 - Drivers 1.31
