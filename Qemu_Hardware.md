@@ -19,7 +19,7 @@
 
 mettre -audio none pour ne rien avoir 
 
-*Warning: recent versions of QEMU (>= 4.0) have a broken support for this sound card. See bug: [[2]](https://bugs.launchpad.net/qemu/+bug/1873769). Briefly, when QEMU's GTK UI is used and audio is playing, you'll experience the QEMU window freezing. In addition, there will be flickering in the audio as well.
+*Warning: recent versions of QEMU (>= 4.0) have a broken support for this sound card. See bug: [[2]](https://bugs.launchpad.net/qemu/+bug/1873769). Briefly, when QEMU's GTK UI is used and audio is playing, you'll experience the QEMU window freezing. In addition, there will be flickering in the audio as well. (wiki.osdev.org)[https://wiki.osdev.org/Sound_Blaster_16]
 
 <br> 
 
