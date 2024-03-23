@@ -13,6 +13,17 @@ Activer le `menu boot`
 > [!WARNING]
 > Pour le moment je n'ai pas réussi sous windows host à faire transiter le son entre deux PC.
 
+Syntaxe:
+```
+-spice port=<port>[,options]
+```
+
+options:
+- Pas de password: disable-ticketing=on
+
+
+
+
 <br>
 
 ### Spice
