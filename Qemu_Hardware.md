@@ -13,13 +13,17 @@
 <br>
 
 # Cartes son:
-- sb16   : Creative Sound Blaster 16, bus isa (peut poser problème)
+- sb16   : Creative Sound Blaster 16, bus isa (peut poser problème*)
 - AC97 : Intel 82801AA AC97 Audio, bus PCI, alias "ac97" (1999)
 - ES1370 : ENSONIQ AudioPCI ES1370, bus PCI (1997)
 
 mettre -audio none pour ne rien avoir 
 
+*Warning: recent versions of QEMU (>= 4.0) have a broken support for this sound card. See bug: [[2]](https://bugs.launchpad.net/qemu/+bug/1873769). Briefly, when QEMU's GTK UI is used and audio is playing, you'll experience the QEMU window freezing. In addition, there will be flickering in the audio as well.
+
 <br> 
+
+
 
 draft
 name "adlib", bus ISA, desc "Yamaha YM3812 (OPL2)"
