@@ -23,12 +23,11 @@
 * QEMU Aide/Help
 ** link:Qemu_Hardware[]
 ** link:./Aide_Params_QEMU_FR[Paramètres QEMU]
+--
+** link:https://github.com/daerlnaxe/QemuPlay/blob/main/Documentation/French/Aide_QEMU/Commandes.md[Commandes QEMU]
+
 ** link:Documentation/French/Aide_QEMU/Commandes.md
 ** link:.Console-QEMU[Console QEMU]
-** link:https://github.com/daerlnaxe/QemuPlay/blob/main/Documentation/French/Aide_QEMU/Commandes.md[Commandes QEMU]
-** link:/blob/main/Documentation/French/Aide_QEMU/Commandes.md[Commandes QEMU]
-** link:/main/Documentation/French/Aide_QEMU/Commandes.md[Commandes QEMU]
-** link:/Documentation/French/Aide_QEMU/Commandes.md[Commandes QEMU]
 
 ====
 
