@@ -14,6 +14,22 @@ Activer le `menu boot`
 > [!WARNING]
 > Pour le moment je n'ai pas réussi sous windows host à faire transiter le son entre deux PC. Sous linux il est probable qu'il faille utiliser pulseaudio.
 
+
+<br>
+
+Clients:
+- Real VNC Viewer
+
+
+<br>
+
+### Spice
+
+> [!NOTE]
+>Le son transite parfaitement entre deux machines distantes
+
+<br>
+
 Syntaxe:
 ```
 -spice port=<port>[,options]
@@ -24,13 +40,7 @@ Syntaxe:
 Options:
 - Pas de password: disable-ticketing=on
 
-
-
-
 <br>
 
-### Spice
-
-> [!NOTE]
->Le son transite parfaitement entre deux machines distantes
-
+Clients : 
+- Virt-Viewer (Lancer sous Windows comme Remote Viewer)
