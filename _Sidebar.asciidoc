@@ -23,8 +23,9 @@
 * QEMU Aide/Help
 ** link:Qemu_Hardware[]
 ** link:./Aide_Params_QEMU_FR[Paramètres QEMU]
+** link:Documentation/French/Aide_QEMU/Commandes.md
 ** link:.Console-QEMU[Console QEMU]
-** link:./AideRéseauQemu[Réseau QEMU]
+** link:https://github.com/daerlnaxe/QemuPlay/Documentation/French/Aide_QEMU/Commandes.md[Commandes QEMU]
 ====
 
 .Development
