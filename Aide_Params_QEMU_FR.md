@@ -6,19 +6,22 @@ Activer le `menu boot`
 ```
 
 <br>
+<hr>
 
 ## Affichage déporté
 ### VNC
 
 > [!WARNING]
-> Pour le moment je n'ai pas réussi sous windows host à faire transiter le son entre deux PC.
+> Pour le moment je n'ai pas réussi sous windows host à faire transiter le son entre deux PC. Sous linux il est probable qu'il faille utiliser pulseaudio.
 
 Syntaxe:
 ```
 -spice port=<port>[,options]
 ```
 
-options:
+<br>
+
+Options:
 - Pas de password: disable-ticketing=on
 
 
