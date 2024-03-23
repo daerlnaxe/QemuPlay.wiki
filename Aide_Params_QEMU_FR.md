@@ -14,6 +14,20 @@ Activer le `menu boot`
 > [!WARNING]
 > Pour le moment je n'ai pas réussi sous windows host à faire transiter le son entre deux PC. Sous linux il est probable qu'il faille utiliser pulseaudio.
 
+<br>
+
+Syntaxe:
+```
+-vnc :<port>
+```
+
+<br>
+
+#### Problème de décalage pointeur host/guest
+Utiliser l'option ci-dessous qui est totalement compatible windows98
+```
+-usbdevice tablet 
+```
 
 <br>
 
