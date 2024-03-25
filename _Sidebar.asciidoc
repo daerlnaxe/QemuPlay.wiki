@@ -13,7 +13,6 @@
 ====
 .Accueil
 * link:./Qemu2D[Qemu2D]
-** link:./Presentation_FR[Présentation]  
 *** link:./Tutoriel_FR[Tutoriel]
 *** link:./Aide_FR[Aide]
 **** link:./AideBaseQemu_FR[Base Qemu]
