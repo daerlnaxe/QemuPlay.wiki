@@ -16,7 +16,6 @@
 *** link:./Tutoriel_FR[Tutoriel]
 *** link:./Aide_FR[Aide]
 **** link:./AideBaseQemu_FR[Base Qemu]
-**** link:./AideShaderGlass_FR[ShaderGlass]
 * link:./Qemu3DFX[Qemu3DFX]
 * link:./ArchW98[ArchW98]
 
