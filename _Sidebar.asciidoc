@@ -15,7 +15,6 @@
 * link:./Qemu2D[Qemu2D]
 *** link:./Tutoriel_FR[Tutoriel]
 * link:./Qemu3DFX[Qemu3DFX]
-* link:./ArchW98[ArchW98]
 
 
 --
