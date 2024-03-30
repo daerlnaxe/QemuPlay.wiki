@@ -14,16 +14,5 @@
 <br>
 
 # Etude
-## Références
-### Drivers
-- [Vogons](http://vogonsdrivers.com/index.php?catid=1&menustate=0,0)
-
-<br>
-
-<hr>
-
-#Caractéristiques
-# Logiciel
-- serveur ftp gratuit (Typsoft FTP server)(https://web.archive.org/web/20080318154239/http://en.typsoft.com/)
 
 
