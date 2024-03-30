@@ -1,8 +1,14 @@
 Welcome to the QemuPlay wiki!
 
+<br>
+
 Pour les Français https://daerlnaxe.github.io/QemuPlay/
 
-Une version Anglaise quand j'aurais le temps.
+Une version Anglaise quand j'aurais le temps, j'étais parti pour tout mettre sur le wiki quand j'ai vu les limitations.
+
+<br>
+
+For the english version, i'm sorry but i began on the wiki when i saw all the limitations. For the while, i make the french version then i will continue to pass all my documents on it. At then end i will translate it as soon as possible. I'm not english fluent, at least that's my feeling.
 
 <br>
 
